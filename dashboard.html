@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <h2>SMS Portal</h2>
+            <ul class="menu">
+                <li class="active"><a href="#">Dashboard</a></li>
+                <li><a href="#">Students</a></li>
+                <li><a href="#">Courses</a></li>
+                <li><a href="#">Teachers</a></li>
+                <li><a href="#">Settings</a></li>
+            </ul>
+        </aside>
+        <div class="main-wrapper">
+            <header class="header">
+                <h1>Student Management System</h1>
+            </header>
+            <main class="main-content">
+                <div class="cards-grid">
+                    <div class="card">
+                        <h3>Total Students</h3>
+                        <p class="count">1,250</p>
+                    </div>
+                    <div class="card">
+                        <h3>Total Courses</h3>
+                        <p class="count">48</p>
+                    </div>
+                    <div class="card">
+                        <h3>Total Teachers</h3>
+                        <p class="count">85</p>
+                    </div>
+                </div>
+                <div class="table-container">
+                    <h2>Student Information</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Student ID</th>
+                                <th>Student Name</th>
+                                <th>Email</th>
+                                <th>Course</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>STU-101</td>
+                                <td>Ayesha Khan</td>
+                                <td>ayesha@example.com</td>
+                                <td>Computer Science</td>
+                                <td><span class="badge active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td>STU-102</td>
+                                <td>Ali Raza</td>
+                                <td>ali@example.com</td>
+                                <td>Software Engineering</td>
+                                <td><span class="badge active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td>STU-103</td>
+                                <td>Sara Ahmed</td>
+                                <td>sara@example.com</td>
+                                <td>Information Technology</td>
+                                <td><span class="badge inactive">Pending</span></td>
+                            </tr>
+                            <tr>
+                                <td>STU-104</td>
+                                <td>Usman Hassan</td>
+                                <td>usman@example.com</td>
+                                <td>Data Science</td>
+                                <td><span class="badge active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td>STU-105</td>
+                                <td>Zainab Fatima</td>
+                                <td>zainab@example.com</td>
+                                <td>Cyber Security</td>
+                                <td><span class="badge active">Active</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
